@@ -1,0 +1,223 @@
+# Brand Guidelines — Clothing Ecommerce App (AU) v1
+
+## 1) Brand Foundation
+**Brand idea:** A clean, trustworthy clothing store experience that feels effortless to browse and confident to buy from.  
+**Target vibe:** Modern • Minimal • Elevated • Friendly  
+**Brand promise:** Clear sizing, clear pricing, flat shipping, quick checkout.  
+**Positioning statement:** A single-store Australian clothing shop focused on a smooth purchase journey with simple, transparent rules.
+
+---
+
+## 2) Voice & Tone
+### Voice traits
+- Clear and direct
+- Style-aware (but not hype-y)
+- Reassuring (especially around sizing/returns)
+- Inclusive and respectful
+
+### Do / Don’t
+**Do**
+- “Payment confirmed.”
+- “Flat shipping across Australia.”
+- “True to size. If between sizes, size up.”
+
+**Don’t**
+- “Oopsie 😅 something broke”
+- “Invalid input” (without guidance)
+- Over-promising: “best ever”, “perfect for everyone”
+
+### Microcopy rules
+- Buttons are verb-first: **Add to cart**, **Continue to checkout**, **Save changes**
+- Errors: explain and guide (what happened + how to fix)
+- Consistency: use the same label everywhere (e.g., always **Cart**, not Bag/Basket)
+
+---
+
+## 3) Visual Identity
+### Logo rules (even if placeholder for now)
+- Use one primary logo + one simplified icon (favicon/app icon)
+- Clear space around logo = height of main letterform
+- Never stretch, rotate, or add heavy effects
+- Minimum digital size: 24px height
+
+---
+
+## 4) Colour System (Neutral-first, Clothing-friendly)
+
+### Primary (Actions / links)
+- **Deep Ink:** `#111827`  
+Use for primary buttons, key links, active states.
+
+### Accent (pick ONE direction)
+Choose a single accent and use sparingly for badges, selected states, subtle highlights.
+
+**Option A — Premium Minimal**
+- Accent: **Sage:** `#15803D`
+
+**Option B — Street Modern**
+- Accent: **Cobalt:** `#2563EB`
+
+**Option C — Warm Boutique**
+- Accent: **Terracotta:** `#C2410C`
+
+### Neutrals
+- Primary text: `#0F172A`
+- Secondary text: `#475569`
+- Border: `#E2E8F0`
+- Surface: `#F8FAFC`
+- Background: `#FFFFFF`
+
+### Semantic colours
+- Success: `#16A34A`
+- Warning: `#D97706`
+- Error: `#DC2626`
+
+**Rules**
+- Primary buttons always use **Deep Ink**.
+- Accent is never the primary CTA colour.
+- Red is for errors only (not “sale” unless explicitly chosen).
+
+---
+
+## 5) Typography
+### Recommended (simple + modern)
+- Headings: **Inter** (600–700)
+- Body: **Inter** (400–500)
+
+### Type scale (web)
+- H1: 36–44 / 1.1
+- H2: 28–32 / 1.2
+- H3: 20–22 / 1.3
+- Body: 15–16 / 1.5
+- Small: 12–13 / 1.4
+
+**Rules**
+- Prioritise readability for size/fit info
+- Use weight for emphasis instead of huge font jumps (especially for prices)
+
+---
+
+## 6) Layout & Spacing
+### Grid
+- Max width: 1200–1280px
+- Gutter: 24px
+- Spacing system: 4 / 8 / 16 / 24 / 32 / 48 (8px base)
+
+### Corners
+- Cards: 16px
+- Buttons: 12px
+- Inputs: 10–12px
+
+### Elevation
+- Keep shadows subtle; use mostly border + surface contrast
+- Use shadows mainly for overlays (dropdowns/modals)
+
+---
+
+## 7) Imagery & Photography (Clothing Rules)
+**Consistency beats “cool.”**
+- Neutral backgrounds (white/soft grey)
+- Consistent lighting temperature across the catalog
+- Avoid heavy filters
+
+### Per product image set (recommended)
+1) Front (flat-lay or model)
+2) Back
+3) Detail (fabric / stitching / zipper)
+4) Lifestyle (optional)
+
+### Fit clarity (recommended)
+- If using models: include height + size worn
+- Always show a close-up for fabric texture
+
+---
+
+## 8) Iconography
+- Use one consistent icon set (outline recommended)
+- Icons support text; never rely on icons alone for critical actions
+
+---
+
+## 9) Clothing-specific UX Requirements
+
+### Product Card must show
+- Image
+- Product name
+- Price (AUD)
+- Stock status (In stock / Low stock / Out of stock)
+
+**Optional (nice-to-have)**
+- Colour swatches (with labels on hover/tap)
+- New/Sale badge
+
+### Product Detail Page must include (non-negotiable)
+- Size selector (disable out-of-stock sizes)
+- Fit guidance (e.g., “True to size”)
+- Fabric/material + care
+- Shipping + returns summary (short), expandable for full details
+- Size Guide link near the size selector
+
+### Sizing rules
+- Keep size labels consistent (e.g., XS–XL or numeric)
+- Provide “Between sizes?” helper text
+- Don’t hide sizing info behind tabs only; keep it visible
+
+---
+
+## 10) Checkout & Trust Cues (AU)
+Use short reassurance copy near checkout and product details:
+- “Secure checkout powered by Stripe”
+- “Flat shipping across Australia”
+- “Easy returns within 30 days”
+- “Prices in AUD”
+- “GST included” (if your pricing rule includes GST)
+
+---
+
+## 11) Product Writing Rules
+### Product title format
+**Item + Descriptor + Colour**
+- “Relaxed Oxford Shirt — White”
+- “Rib Tank — Black”
+- “Straight Jean — Indigo”
+
+### Description structure (template)
+1) One-line hero benefit
+2) Fit notes (bullets)
+3) Fabric notes (bullets)
+4) Care instructions
+5) Shipping/returns snippet
+
+**Example**
+- “A structured everyday shirt with a soft finish.”
+- Fit: “Relaxed fit • True to size • Model wears M (183cm)”
+- Fabric: “100% cotton • Midweight”
+- Care: “Cold wash • Line dry”
+- Shipping/Returns: “Flat shipping AU-wide • 30-day returns”
+
+---
+
+## 12) Accessibility & Inclusivity
+- Touch targets: minimum 44x44px
+- Never use colour alone to show status
+- Visible keyboard focus states
+- Alt text example: “Model wearing Relaxed Oxford Shirt in White”
+- Swatches must include labels (not colour-only)
+
+---
+
+## 13) UI Component Styling Rules (Quick Reference)
+- Primary button: Deep Ink background, white text
+- Secondary button: Outline with Deep Ink text/border
+- Inputs: clear labels, visible error text below fields
+- Badges: small pill style, accent colour, short text
+- Admin UI: utility-first, table-heavy, clarity > decoration
+
+---
+
+## 14) Brand Direction Selector (choose one)
+Pick ONE direction and apply consistently across photography + accent + tone:
+
+1) **Minimal Premium** (monochrome, editorial, calm) — Accent: Sage  
+2) **Street Modern** (bold accents, energetic) — Accent: Cobalt  
+3) **Warm Boutique** (earthy, friendly) — Accent: Terracotta
